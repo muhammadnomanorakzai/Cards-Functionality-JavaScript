@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Product Cards with Add to Cart</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Featured Products</h1>
+
+      <div class="products-grid">
+        <!-- Product Card 1 -->
+        <div class="product-card">
+          <div class="image-container">
+            <img
+              src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e"
+              alt="Headphones"
+              class="product-image" />
+            <div class="overlay-icons">
+              <button class="icon-btn"><i class="far fa-heart"></i></button>
+              <button class="icon-btn"><i class="far fa-eye"></i></button>
+              <button class="icon-btn"><i class="fas fa-share-alt"></i></button>
+            </div>
+          </div>
+          <div class="product-info">
+            <div class="product-category">ELECTRONICS</div>
+            <h3 class="product-title">Wireless Headphones</h3>
+            <p class="product-description">
+              Premium sound quality with noise cancellation and 30-hour battery
+              life.
+            </p>
+            <div class="price-container">
+              <div class="product-price">$129.99</div>
+              <div class="discount-badge">25% OFF</div>
+            </div>
+            <button class="add-to-cart-btn">
+              <i class="fas fa-shopping-cart"></i> Add to Cart
+            </button>
+            <div class="cart-count">
+              <button class="count-btn">-</button>
+              <span class="count-value">1</span>
+              <button class="count-btn">+</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product Card 2 -->
+        <div class="product-card">
+          <div class="image-container">
+            <img
+              src="https://images.unsplash.com/photo-1523275335684-37898b6baf30"
+              alt="Smart Watch"
+              class="product-image" />
+            <div class="overlay-icons">
+              <button class="icon-btn"><i class="far fa-heart"></i></button>
+              <button class="icon-btn"><i class="far fa-eye"></i></button>
+              <button class="icon-btn"><i class="fas fa-share-alt"></i></button>
+            </div>
+          </div>
+          <div class="product-info">
+            <div class="product-category">WEARABLES</div>
+            <h3 class="product-title">Smart Watch Pro</h3>
+            <p class="product-description">
+              Track your fitness goals and receive notifications right on your
+              wrist.
+            </p>
+            <div class="price-container">
+              <div class="product-price">$199.99</div>
+              <div class="discount-badge">15% OFF</div>
+            </div>
+            <button class="add-to-cart-btn">
+              <i class="fas fa-shopping-cart"></i> Add to Cart
+            </button>
+            <div class="cart-count">
+              <button class="count-btn">-</button>
+              <span class="count-value">1</span>
+              <button class="count-btn">+</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product Card 3 -->
+        <div class="product-card">
+          <div class="image-container">
+            <img
+              src="https://images.unsplash.com/photo-1546868871-7041f2a55e12"
+              alt="Water Bottle"
+              class="product-image" />
+            <div class="overlay-icons">
+              <button class="icon-btn"><i class="far fa-heart"></i></button>
+              <button class="icon-btn"><i class="far fa-eye"></i></button>
+              <button class="icon-btn"><i class="fas fa-share-alt"></i></button>
+            </div>
+          </div>
+          <div class="product-info">
+            <div class="product-category">FITNESS</div>
+            <h3 class="product-title">Insulated Water Bottle</h3>
+            <p class="product-description">
+              Keep your drinks cold for 24 hours or hot for 12 hours with our
+              premium bottle.
+            </p>
+            <div class="price-container">
+              <div class="product-price">$34.99</div>
+              <div class="discount-badge">10% OFF</div>
+            </div>
+            <button class="add-to-cart-btn">
+              <i class="fas fa-shopping-cart"></i> Add to Cart
+            </button>
+            <div class="cart-count">
+              <button class="count-btn">-</button>
+              <span class="count-value">1</span>
+              <button class="count-btn">+</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product Card 4 -->
+        <div class="product-card">
+          <div class="image-container">
+            <img
+              src="https://images.unsplash.com/photo-1491553895911-0055eca6402d"
+              alt="Sneakers"
+              class="product-image" />
+            <div class="overlay-icons">
+              <button class="icon-btn"><i class="far fa-heart"></i></button>
+              <button class="icon-btn"><i class="far fa-eye"></i></button>
+              <button class="icon-btn"><i class="fas fa-share-alt"></i></button>
+            </div>
+          </div>
+          <div class="product-info">
+            <div class="product-category">FOOTWEAR</div>
+            <h3 class="product-title">Running Sneakers</h3>
+            <p class="product-description">
+              Lightweight and comfortable sneakers with enhanced cushioning for
+              running.
+            </p>
+            <div class="price-container">
+              <div class="product-price">$89.99</div>
+              <div class="discount-badge">30% OFF</div>
+            </div>
+            <button class="add-to-cart-btn">
+              <i class="fas fa-shopping-cart"></i> Add to Cart
+            </button>
+            <div class="cart-count">
+              <button class="count-btn">-</button>
+              <span class="count-value">1</span>
+              <button class="count-btn">+</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
